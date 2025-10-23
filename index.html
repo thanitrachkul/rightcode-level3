@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RightCode Game – Level 3: เกมทำเบอร์เกอร์</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <h1>🍔 RightCode Game – Level 3: เกมทำเบอร์เกอร์</h1>
+    </header>
+    <main>
+        <section class="workspace">
+            <h2>🍀 พื้นที่ทำงาน</h2>
+            <div class="slots" id="slots">
+                <div class="slot" data-index="0"><span class="slot-label">1</span></div>
+                <div class="slot" data-index="1"><span class="slot-label">2</span></div>
+                <div class="slot" data-index="2"><span class="slot-label">3</span></div>
+                <div class="slot" data-index="3"><span class="slot-label">4</span></div>
+                <div class="slot" data-index="4"><span class="slot-label">5</span></div>
+            </div>
+        </section>
+        <section class="display">
+            <h2>🍔 การแสดงผล</h2>
+            <div class="example">
+                <div class="burger-example">
+                    <div class="bun top"></div>
+                    <div class="lettuce"></div>
+                    <div class="cheese"></div>
+                    <div class="meat"></div>
+                    <div class="bun bottom"></div>
+                </div>
+                <p>ลองประกอบเบอร์เกอร์ให้เหมือนตัวอย่างด้านบน</p>
+            </div>
+            <div class="blocks" id="blocks">
+                <h3>บล็อกส่วนประกอบเบอร์เกอร์</h3>
+                <div class="block" draggable="true" data-type="top-bun">
+                    <div class="bun top small"></div><span>ขนมปังบน</span>
+                </div>
+                <div class="block" draggable="true" data-type="lettuce">
+                    <div class="lettuce small"></div><span>ผัก</span>
+                </div>
+                <div class="block" draggable="true" data-type="cheese">
+                    <div class="cheese small"></div><span>ชีส</span>
+                </div>
+                <div class="block" draggable="true" data-type="meat">
+                    <div class="meat small"></div><span>เนื้อ</span>
+                </div>
+                <div class="block" draggable="true" data-type="bottom-bun">
+                    <div class="bun bottom small"></div><span>ขนมปังล่าง</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal for correct answer -->
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>เบอร์เกอร์พร้อมเสิร์ฟ!</h2>
+            <button id="play-again">เล่นอีกครั้ง</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
